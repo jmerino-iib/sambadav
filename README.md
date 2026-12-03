@@ -39,6 +39,7 @@ its own drive letter. Fully functional here means that you can edit, copy, move,
 delete and rename files and directories just like they were on a local network
 share. All this over simple HTTPS and without setting up a VPN.
 
+![Web browser UI](img/sambadav-ui-demo.png)
 
 ## How does it work?
 
