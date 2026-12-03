@@ -144,8 +144,7 @@ commandline lookups with `smbclient`:
 smbclient -N -L //yourserver
 ```
 
-Download a SambaDAV release tarball
-[here](../releases). Unpack it in some
+Unpack last release in some
 directory, we'll assume `/tmp` for convenience:
 
 ```sh
