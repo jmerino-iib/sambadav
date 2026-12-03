@@ -1,8 +1,9 @@
 **Note:** The upstream project is no longer maintained. This branch ports it to
-current platforms: PHP 8.2+ and SabreDAV 4.7 (see the `ChangeLog`). It requires the
-`openssl` PHP extension (the abandoned `mcrypt` is no longer used) and, optionally, `ldap`.
+current platforms: PHP 8.2+ and SabreDAV 4.7 and updates the user interface (see the
+`ChangeLog`). It requires the `openssl` PHP extension (the abandoned `mcrypt` is no
+longer used) and, optionally, `ldap`.
 
-![SambaDAV](https://raw.github.com/1afa/sambadav/master/img/png/logo.png)
+![SambaDAV](img/png/logo.png)
 
 # SambaDAV
 
@@ -23,8 +24,6 @@ anywhere), while leaving control over your data and your security entirely with
 you. You can host your Windows network shares as your own "private cloud" over
 standard and secure HTTPS.
 
-Release tarballs can be downloaded [here](https://github.com/1afa/sambadav/releases).
-
 After installing and configuring SambaDAV, a WebDAV-aware service listens for
 requests at an entrypoint URL such as `https://www.example.com/webfolders`. If
 you visit this URL in a browser, you get a password box where you enter your
@@ -33,14 +32,14 @@ listing. You can walk through the file tree, create directories, and download
 or upload files.
 
 As useful as this is, the real power of SambaDAV is in its WebDAV support. If
-you enter the entrypoint URL into Windows' "Map Network Drive" dialog, or Mac
-OS X's "connect to server" dialog, you can mount your shares as a fully
-functional network disk with its own drive letter. Fully functional here means
-that you can edit, copy, move, delete and rename files and directories just
-like they were on a local network share. All this over simple HTTPS and without
-setting up a VPN.
+you enter the entrypoint URL into Windows' "Map Network Drive" dialog, Mac
+OS X's "connect to server" dialog, or Linux direct "davs://" URL on the file
+browser, you can mount your shares as a fully functional network disk with
+its own drive letter. Fully functional here means that you can edit, copy, move,
+delete and rename files and directories just like they were on a local network
+share. All this over simple HTTPS and without setting up a VPN.
 
-[![Build Status](https://travis-ci.org/1afa/sambadav.svg)](https://travis-ci.org/1afa/sambadav)
+![Web browser UI](img/sambadav-ui-demo.png)
 
 ## How does it work?
 
@@ -117,11 +116,17 @@ needs.
 At the start of 2015 the project was transferred to the company developing the
 aforementioned line of SME servers, [1A First Alternative](http://www.1afa.com).
 
+Although by 2026 there were some alternatives integrated into more comprehensive
+solutions like Nextcloud, this tool remains a very lightweight bridge between WebDAV
+and CIFS, enabling HTTPS-based access to shares hosted on SAMBA or other platforms.
+Consequently, the code has been ported —with the assistance of Claude— to PHP
+version 8.x, and the user interface has been revamped.
+
 ## License
 
 SambaDAV is licensed under the terms of the GNU Affero GPL version 3. Please
 refer to the
-[LICENSE](https://github.com/1afa/sambadav/blob/master/LICENSE) file in
+[LICENSE](LICENSE) file in
 the project root. Please contact the authors if you have any licensing
 questions or requests.
 
@@ -139,8 +144,7 @@ commandline lookups with `smbclient`:
 smbclient -N -L //yourserver
 ```
 
-Download a SambaDAV release tarball
-[here](https://github.com/1afa/sambadav/releases). Unpack it in some
+Unpack last release in some
 directory, we'll assume `/tmp` for convenience:
 
 ```sh
@@ -687,7 +691,7 @@ an exclamation mark to appear at the start of a line.
 
 We make no guarantees about the security or fitness for purpose of this
 software. See the
-[LICENSE](https://github.com/1afa/sambadav/blob/master/LICENSE) for
+[LICENSE](LICENSE) for
 specifics.
 
 
