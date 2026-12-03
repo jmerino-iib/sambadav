@@ -116,11 +116,17 @@ needs.
 At the start of 2015 the project was transferred to the company developing the
 aforementioned line of SME servers, [1A First Alternative](http://www.1afa.com).
 
+Although by 2026 there were some alternatives integrated into more comprehensive
+solutions like Nextcloud, this tool remains a very lightweight bridge between WebDAV
+and CIFS, enabling HTTPS-based access to shares hosted on SAMBA or other platforms.
+Consequently, the code has been ported —with the assistance of Claude— to PHP
+version 8.x, and the user interface has been revamped.
+
 ## License
 
 SambaDAV is licensed under the terms of the GNU Affero GPL version 3. Please
 refer to the
-[LICENSE](https://github.com/1afa/sambadav/blob/master/LICENSE) file in
+[LICENSE](LICENSE) file in
 the project root. Please contact the authors if you have any licensing
 questions or requests.
 
@@ -139,7 +145,7 @@ smbclient -N -L //yourserver
 ```
 
 Download a SambaDAV release tarball
-[here](https://github.com/1afa/sambadav/releases). Unpack it in some
+[here](../releases). Unpack it in some
 directory, we'll assume `/tmp` for convenience:
 
 ```sh
@@ -686,7 +692,7 @@ an exclamation mark to appear at the start of a line.
 
 We make no guarantees about the security or fitness for purpose of this
 software. See the
-[LICENSE](https://github.com/1afa/sambadav/blob/master/LICENSE) for
+[LICENSE](LICENSE) for
 specifics.
 
 
